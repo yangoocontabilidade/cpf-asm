@@ -1,0 +1,13 @@
+# Fim de linha LF no repositório.
+* text=auto eol=lf
+
+# Binários montados: sem conversão.
+*.wasm binary
+*.dll binary
+*.lib binary
+*.obj binary
+*.o binary
+*.so binary
+
+# Arquivo gerado a partir de src/wasm/cpf.wat.
+js/cpf-wasm.js linguist-generated

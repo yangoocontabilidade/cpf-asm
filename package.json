@@ -1,0 +1,57 @@
+{
+  "name": "cpf-asm",
+  "version": "0.1.0",
+  "description": "Validador de CPF em assembly: WebAssembly de 561 bytes para JavaScript (Node.js, navegador, Deno, Bun) e x86-64 nativo para C, Python e outras linguagens. Verifica formato, dígitos repetidos e dígitos verificadores, calcula os verificadores e formata. Rápido, sem dependências e sem alocação.",
+  "keywords": [
+    "cpf",
+    "validar cpf",
+    "validador de cpf",
+    "validacao cpf",
+    "digito verificador",
+    "assembly",
+    "webassembly",
+    "wasm",
+    "x86-64",
+    "nasm",
+    "receita federal",
+    "brasil",
+    "documento",
+    "zero-dependencies"
+  ],
+  "homepage": "https://github.com/yangoocontabilidade/cpf-asm#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yangoocontabilidade/cpf-asm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yangoocontabilidade/cpf-asm/issues"
+  },
+  "author": "Yangoo Contabilidade Digital (https://yangoocontabilidadedigital.com/)",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "js/",
+    "dist/",
+    "include/",
+    "src/",
+    "AVISO-LEGAL.md",
+    "CHANGELOG.md"
+  ],
+  "types": "./js/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./js/index.d.ts",
+      "default": "./js/index.js"
+    },
+    "./wasm": "./dist/cpf.wasm",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "montar": "node ferramentas/montar.js",
+    "medir": "node ferramentas/medir-desempenho.js"
+  }
+}
